@@ -1,5 +1,10 @@
 {
   "latest_version": "1.1.1",
   "download_url": "https://github.com/jpinformatique59/checkuppc-releases/releases/download/v1.1.1/Kura_PC_Setup_v1.1.1.exe",
-  "release_notes": "Votre licence est conservée lors des mises à jour et, si elle ne peut pas être vérifiée, Kura PC vous en donne la raison."
+  "release_notes": "Votre licence est conservée lors des mises à jour et, si elle ne peut pas être vérifiée, Kura PC vous en donne la raison.",
+  "macos": {
+    "latest_version": "1.0.2",
+    "download_url": "https://kura-pc.fr/Kura-Mac-1.0.2.dmg",
+    "release_notes": "Première version de Kura-Mac pour macOS."
+  }
 }
